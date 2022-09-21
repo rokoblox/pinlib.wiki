@@ -10,7 +10,7 @@ You could use `PinLib.createStaticMapMarker(...)` if you wish to create a static
 
 ## Using your map marker with blocks
 
-### 0.1.3 and below ([Deprecated since 0.2.0](a))
+### 0.1.3 and below ([Deprecated since 0.2.0](https://github.com/rokoblox/pinlib/commit/661f8c14f47cccbc2a987e063a49a639f19483f4))
 Implement `IMapMarkedBlock` in your `Block` class and override
 method `getCustomMarker()` to return your custom map marker type (make sure to store it in a static field). 
 
