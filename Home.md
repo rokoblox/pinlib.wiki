@@ -21,7 +21,8 @@ Use `PinLib.registerMapMarkedBlock(...)` method to register your block as a map 
 PinLib.registerMapMarkedBlock(
     BLOCK,
     () -> myMapMarkerType, // You could use PinLib.getDefaultMarker()
-    (world, pos) -> 0xFFFFFFFFL, // ARGB format.
+    (world, pos) -> 0xFFFFFFFFL, // Icon color, ARGB format.
+    (world, pos) -> 0xFFFFFFFFL, // Text color.
     // Use net.minecraft.util.math.ColorHelper.Argb.getArgb(alpha, red, green, blue) to get a long number from 4 argb values.
     (world, pos) -> Text.literal("Hello world!").setStyle(Style.Empty) // Or null.
     // setStyle() is used because the game loads an empty style from NBT data after saving and loading
